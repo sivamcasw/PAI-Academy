@@ -1,5 +1,7 @@
 # PAI Academy - Project Intent
 
+> **Status:** Approved for Phase 1 (2026-12-16). Open Decisions in Section 8 remain unresolved and must be settled before final launch.
+
 ## 1. Purpose
 
 Build PAI Academy as a public training institute website with:
